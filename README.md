@@ -55,6 +55,23 @@ Roles define what agents are allowed to do.
 3. For this training lab, grant the permissions needed to administer and work tickets.
 4. Save the role.
 
+<h3>Part 3- Configure Departments</h3>
+
+Objective: Create departments to categorize priorities and workload for staff
+
+Go to Admin Panel > Agents > Departments and create or verify these departments:
+• Support
+• SysAdmins
+• Online Banking
+
+<h3>Part 4- Configure a Cross-Department Team</h3>
+Objective: Allow agents from different departments to collaborate without changing their primary department.
+
+1. Go to Admin Panel > Agents > Teams.
+2. Create a team named Major Incident Team.
+3. Leave the team available for later assignment.
+4. Save the team.
+
 
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
