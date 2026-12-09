@@ -83,8 +83,7 @@ Objective: Allow end users to submit tickets through the web portal without requ
 4. Save the settings.
 
 <h3>Part 6- Create Agents</h3>
-
-
+Objective: Create agent names and assign them specific access, different departments
 
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
