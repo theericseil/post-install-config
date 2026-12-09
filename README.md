@@ -17,11 +17,10 @@ This tutorial outlines the post installation stages after setting up the osTicke
 
 <h2>Post-Install Configuration Objectives</h2>
 
-- Microsoft Azure (To setup resource group & virtual machine)
- -Virtual Machine
-- 
-- Item 4
-- Item 5
+-Microsoft Azure (To setup resource group & virtual machine)
+-Virtual Machine (Setup via Azure) 
+-Remote Desktop System (To login into the virtual machine)
+-OSTicket preset-up installation stages completed from previous lab
 
 <h2>Configuration Steps</h2>
 
