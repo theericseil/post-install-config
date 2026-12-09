@@ -65,12 +65,22 @@ Go to Admin Panel > Agents > Departments and create or verify these departments:
 • Online Banking
 
 <h3>Part 4- Configure a Cross-Department Team</h3>
+
 Objective: Allow agents from different departments to collaborate without changing their primary department.
 
 1. Go to Admin Panel > Agents > Teams.
 2. Create a team named Major Incident Team.
 3. Leave the team available for later assignment.
 4. Save the team.
+
+<h3>Part 5- Configure Ticket Submission</h3>
+
+Objective: Allow end users to submit tickets through the web portal without requiring account registration.
+
+1. Go to Admin Panel > Settings > Users.
+2. Review the registration and authentication settings.
+3. Configure the environment so a guest user can submit a ticket for the exercises in Lab 3.
+4. Save the settings.
 
 
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
