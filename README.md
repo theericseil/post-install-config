@@ -82,6 +82,9 @@ Objective: Allow end users to submit tickets through the web portal without requ
 3. Configure the environment so a guest user can submit a ticket for the exercises in Lab 3.
 4. Save the settings.
 
+<h3>Part 6- Create Agents</h3>
+
+
 
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
