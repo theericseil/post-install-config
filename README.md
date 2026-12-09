@@ -8,7 +8,9 @@ This tutorial outlines the post installation stages after setting up the osTicke
 <h2>Environments and Technologies Used</h2>
 
 - Microsoft Azure (Virtual Machines/Compute)
+
 - Remote Desktop
+
 - Internet Information Services (IIS)
 
 <h2>Operating Systems Used </h2>
@@ -18,13 +20,42 @@ This tutorial outlines the post installation stages after setting up the osTicke
 <h2>Post-Install Configuration Objectives</h2>
 
 -Microsoft Azure (To setup resource group & virtual machine)
+
 -Virtual Machine (Setup via Azure) 
+
 -Remote Desktop System (To login into the virtual machine)
+
 -OSTicket preset-up installation stages completed from previous lab
+
+<h2>Prequisites</h2>
+
+• Lab 1 completed successfully.
+• The osticket-vm Azure VM is running.
+• Ability to sign into the osTicket staff control panel with an administrator account.
+
+Lab URLs
+• Staff Control Panel: http://localhost/osTicket/scp/login.php
+• End-User Portal: http://localhost/osTicket
 
 <h2>Configuration Steps</h2>
 
-<p>
+<h3>Part 1- Understand the Admin & Agent Panels <h3></h3>
+  
+  Objective: Be able to sign into the panels via the OSTicket database
+1.  Sign in to the Staff Control Panel.
+2.  Switch between the Agent Panel and Admin Panel.
+3.  Observe that the Agent Panel is used for day-to-day ticket work- While the Admin Panel is used to configure the help desk.
+
+<h3>Part 2-Configure A Role </h3>
+Configure a Role
+Roles define what agents are allowed to do.
+
+1. Go to Admin Panel > Agents > Roles.
+2. Create a role named Supreme Admin.
+3. For this training lab, grant the permissions needed to administer and work tickets.
+4. Save the role.
+
+
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
