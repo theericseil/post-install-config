@@ -17,8 +17,6 @@ This tutorial outlines the post installation stages after setting up the osTicke
 
 - Windows Server 2022
 
-- 22
-
 <h2>Post-Install Configuration Objectives</h2>
 
 -Microsoft Azure (To setup resource group & virtual machine)
