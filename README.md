@@ -85,6 +85,27 @@ Objective: Allow end users to submit tickets through the web portal without requ
 <h3>Part 6- Create Agents</h3>
 Objective: Create agent names and assign them specific access, different departments
 
+<h3>Part 7- Create End Users</h3>
+Objective: To create end users who will be users within the OSTicket database
+
+<h3>Part 8- Configure SLAs</h3>
+Objective: To create service level agreement plans- Figure out which tasks need to be completed
+
+1. Go to Admin Panel > Manage > SLA Plans and create:
+
+A.) Sev-A
+• Grace Period: 1 hour
+• Schedule: 24/7
+
+B.) Sev-B
+• Grace Period: 4 hours
+• Schedule: 24/7
+
+C.) Sev-C
+• Grace Period: 8 hours
+• Schedule: business hours, if a business-hours schedule is available; otherwise document the schedule you use.
+
+
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
