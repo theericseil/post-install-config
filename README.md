@@ -103,7 +103,20 @@ B.) Sev-B
 
 C.) Sev-C
 • Grace Period: 8 hours
-• Schedule: business hours, if a business-hours schedule is available; otherwise document the schedule you use.
+• Schedule: Business hours (i.e. Monday-Friday, 8AM-5PM EST)
+
+Why create SLA levels? To determine urgency levels of tickets that come in. It helps to see which tasks need immediate attention (i.e. Within 1 hour), while other tasks can be addressed during normal business hours (24 hours)
+
+<h3>Part 9-Configure Help Topics</h3>
+
+Objective: To create and categorize topics while identifying tickets that need more attention than not.
+
+1. Go to Admin Panel > Manage > Help Topics and create:
+• Business Critical Outage (Report An Issue)
+• Personal Computer Issues (Report An Issue)
+• Equipment Request (General Inquiry)
+• Password Reset (General Inquiry)
+• Other (Report An Issue)
 
 
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
