@@ -118,6 +118,19 @@ Objective: To create and categorize topics while identifying tickets that need m
 • Password Reset (General Inquiry)
 • Other (Report An Issue)
 
+<h3>Part 10 — Validate the Configuration</h3>
+
+Objective: Double check that all steps were successfully created to start working through ticket lifecyles
+
+* Supreme Admin role exists.
+• Support, SysAdmins, and Online Banking departments exist.
+• Major Incident Team exists.
+• Agents & users are created
+• Sev-A, Sev-B, and Sev-C SLA plans exist.
+• All five help topics exist.
+• A guest user can reach the end-user portal and begin creating a ticket.
+
+
 
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
